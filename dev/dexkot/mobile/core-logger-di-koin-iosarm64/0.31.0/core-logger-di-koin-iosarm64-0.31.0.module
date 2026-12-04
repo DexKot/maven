@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-logger-di-koin/0.31.0/core-logger-di-koin-0.31.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-logger-di-koin",
+    "version": "0.31.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger-firebase",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger-posthog",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-logger-di-koin-iosArm64Main-0.31.0.klib",
+          "url": "core-logger-di-koin-iosarm64-0.31.0.klib",
+          "size": 6210,
+          "sha512": "664928a4cab1df27951cb77f220218f45d1dee8371066b366dc5a9c1d502b611606b143bd75499be3133b948e116453c291de5dae4275e2226888bef93fc8825",
+          "sha256": "d277c9e4f3da4bb32d3dc2070e840ed3d420d6e6f961d93ad79b46364e4314dd",
+          "sha1": "7601bb85804e811bb402cd9c19a7f4ca4d06fa32",
+          "md5": "439641505a5d18c8415c4d6e1293f734"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-logger-di-koin-iosarm64-0.31.0-sources.jar",
+          "url": "core-logger-di-koin-iosarm64-0.31.0-sources.jar",
+          "size": 2287,
+          "sha512": "1338703693fb1a6c4301e021619ed48199d94a4114428fab4470d01bfea4351ae46036142ce404e721b70a99afc9d4d2db6ed44d9edd3e736d3740f09d3c7bae",
+          "sha256": "fcd782b1048fd9f658e704c1fbb5c411307a91e3f8c70cb6acbc0e1bac4dc976",
+          "sha1": "13a4625d6400e608d13eac58cfd4f69664a8ef3e",
+          "md5": "91c59ea784d016b7d08c04368268833c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger-firebase",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-logger-posthog",
+          "version": {
+            "requires": "0.31.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-logger-di-koin-iosarm64-0.31.0-metadata.jar",
+          "url": "core-logger-di-koin-iosarm64-0.31.0-metadata.jar",
+          "size": 261,
+          "sha512": "91effc5c2d306943c5a08eb5f8d4854d8fca71093994fe72cc8e498f9319ded4b88e4fd313c684922210c726a4b435227260ba8b1454c5c48092d44e10d56b2d",
+          "sha256": "11b770abb260c7d042fac975a6d8dac2fc5d821069985c402223369f1a8988b6",
+          "sha1": "8fb7c37227282040da237de17d2e7d4e2d4499bd",
+          "md5": "94ffc2794969333e9e8530e693ed2b08"
+        }
+      ]
+    }
+  ]
+}
