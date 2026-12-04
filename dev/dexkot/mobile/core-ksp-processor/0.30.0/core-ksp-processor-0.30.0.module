@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.dexkot.mobile",
+    "module": "core-ksp-processor",
+    "version": "0.30.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ksp-processor-0.30.0.jar",
+          "url": "core-ksp-processor-0.30.0.jar",
+          "size": 47120,
+          "sha512": "6423a3630d25d23b55d74c4396d42d119da139affc556eb8028f27d82ca5ee02deee0c498460e72e36bd8377af43751343b52d8ffc36ed26ad66aaab9d830d39",
+          "sha256": "421150af04d8a02cbdc479c5ada014347ee4a4ccf60a5add34a37c9efd0b1a83",
+          "sha1": "600f6816c6da03ad1e3a21499e2dc9aeac39fdc0",
+          "md5": "3f14ccdd90434e1357df0c558fc0f8a6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.devtools.ksp",
+          "module": "symbol-processing-api",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ksp-processor-0.30.0.jar",
+          "url": "core-ksp-processor-0.30.0.jar",
+          "size": 47120,
+          "sha512": "6423a3630d25d23b55d74c4396d42d119da139affc556eb8028f27d82ca5ee02deee0c498460e72e36bd8377af43751343b52d8ffc36ed26ad66aaab9d830d39",
+          "sha256": "421150af04d8a02cbdc479c5ada014347ee4a4ccf60a5add34a37c9efd0b1a83",
+          "sha1": "600f6816c6da03ad1e3a21499e2dc9aeac39fdc0",
+          "md5": "3f14ccdd90434e1357df0c558fc0f8a6"
+        }
+      ]
+    }
+  ]
+}
