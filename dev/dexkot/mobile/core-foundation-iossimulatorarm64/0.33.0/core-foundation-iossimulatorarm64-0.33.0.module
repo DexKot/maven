@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-foundation/0.33.0/core-foundation-0.33.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-foundation",
+    "version": "0.33.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-foundation-iosSimulatorArm64Main-0.33.0.klib",
+          "url": "core-foundation-iossimulatorarm64-0.33.0.klib",
+          "size": 25243,
+          "sha512": "46a4f798f27d5b42fcb9b40bc308c17ce1954ce98c4cf57699a11bcb0b0e9938985da069a63cf05239d9fe076a219dcdd0b53f6a7859413db040810d0b4e4791",
+          "sha256": "c38d0a934fde0a99e908ce260f784db5dc3a18a41b2a25ea754288a8d52923ed",
+          "sha1": "9575d7c9d225ca03b0076601d4fc0822033db7cb",
+          "md5": "32bbc1c00227c11ea2ba115cebedb5ba"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-foundation-iossimulatorarm64-0.33.0-sources.jar",
+          "url": "core-foundation-iossimulatorarm64-0.33.0-sources.jar",
+          "size": 10836,
+          "sha512": "26adbe3751203a476c1f29e8c22e0c9643774e32d41637e45cfb81c8666bc25c740419f9f8292162b7dfad61ca594a5a5ce3eb8a97bf924bd0db751017335524",
+          "sha256": "bf067b2dec418a552489ceaa05501ee057aefc13181ad012577eb6577fc38a7b",
+          "sha1": "903a769e886c3d62621b41c9eeeaa1802af5216e",
+          "md5": "b212b6c0207fd9b64e16ac0dadb28bf3"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-foundation-iossimulatorarm64-0.33.0-metadata.jar",
+          "url": "core-foundation-iossimulatorarm64-0.33.0-metadata.jar",
+          "size": 4022,
+          "sha512": "5edc6a0d0b66036b102509f4df4182070c67b0e376f56205d30c7993d86d3df1d1915e450c6f95976d4a6bd5f944ba83311f4587663971d87feb6efba41aa5f6",
+          "sha256": "3cb80cd1f191d74969122739022ac7ff6c183ec913d3b86596150b2854a494f4",
+          "sha1": "f35317873bac60977c1c337332c7ba6c494b4ce7",
+          "md5": "ac39efe511646e3d9c97efeb2019954b"
+        }
+      ]
+    }
+  ]
+}

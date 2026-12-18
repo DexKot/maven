@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-di-koin/0.33.0/core-permission-di-koin-0.33.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-di-koin",
+    "version": "0.33.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.33.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-iosArm64Main-0.33.0.klib",
+          "url": "core-permission-di-koin-iosarm64-0.33.0.klib",
+          "size": 5741,
+          "sha512": "8edf9183210eb387b380498c13b259c372626e72c9bfe5dd362eb3736631381a2ad5386d61c36e42c9a9d6bf648f142dff64d9e2b8b0f0d9a8185198afd1ff98",
+          "sha256": "5ed07f07f8b8d447012b717ec2cebd5d0bb74e1eb96908b89cee3c7bbeea3207",
+          "sha1": "d845086294caf4ae65a6b4af98f0aff8c508910b",
+          "md5": "55df6358dc2794e1ba9205a22de82631"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-di-koin-iosarm64-0.33.0-sources.jar",
+          "url": "core-permission-di-koin-iosarm64-0.33.0-sources.jar",
+          "size": 3767,
+          "sha512": "da1bea2930bcd88d5f02d5d68237bf00db7ae8e805e72e38aaee978c196990367c1be921886262efc7b6e179899f2bf3d87946dcfa721def42f2742940d14ac8",
+          "sha256": "5f62a36afc1271121fa8809f2f1d4dacd17b699ee0ee4e8f6fe6e19223874db7",
+          "sha1": "552315c7fc2ed37dbc5b0070d762b48427c54353",
+          "md5": "026992947e634270784cb399b9a80b1c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.33.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-iosarm64-0.33.0-metadata.jar",
+          "url": "core-permission-di-koin-iosarm64-0.33.0-metadata.jar",
+          "size": 2694,
+          "sha512": "f965c78e1a5a25a2ad8bbfb0c3c976ada0cdd3a64c1a303c6912b50d418371b923428a1a48acf9073a9229b8bf55707b241f2a12da17ca59a210d9837d0a65de",
+          "sha256": "c4edc204c3839df50685e777ce64beb5827b74d75eac53ccf47828f3484e00b4",
+          "sha1": "c870259d923a1127cac6e592d88304ad378ff34f",
+          "md5": "c3f9660a9e80cd3c5e695315fbb690dc"
+        }
+      ]
+    }
+  ]
+}

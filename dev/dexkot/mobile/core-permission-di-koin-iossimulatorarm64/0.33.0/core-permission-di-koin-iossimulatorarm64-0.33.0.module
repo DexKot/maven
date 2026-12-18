@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-di-koin/0.33.0/core-permission-di-koin-0.33.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-di-koin",
+    "version": "0.33.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.33.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-iosSimulatorArm64Main-0.33.0.klib",
+          "url": "core-permission-di-koin-iossimulatorarm64-0.33.0.klib",
+          "size": 5806,
+          "sha512": "b2d1f722329d8d11d077ac54512e2327d3834d44ad0e4e302c7bff50aa5b4954db73ca9791fa2fc323d9077042a5a76f2e9e409735993c1df5c0508894f52f6e",
+          "sha256": "602a8f61811b5dcfcaeed8b0729cb183c56642aa896209a5681f082a3ec92c71",
+          "sha1": "572fb72532d44a169cb41ee314949d97ced2baa0",
+          "md5": "621f19e1d560b13923eb3726267e8dd1"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-di-koin-iossimulatorarm64-0.33.0-sources.jar",
+          "url": "core-permission-di-koin-iossimulatorarm64-0.33.0-sources.jar",
+          "size": 3767,
+          "sha512": "da1bea2930bcd88d5f02d5d68237bf00db7ae8e805e72e38aaee978c196990367c1be921886262efc7b6e179899f2bf3d87946dcfa721def42f2742940d14ac8",
+          "sha256": "5f62a36afc1271121fa8809f2f1d4dacd17b699ee0ee4e8f6fe6e19223874db7",
+          "sha1": "552315c7fc2ed37dbc5b0070d762b48427c54353",
+          "md5": "026992947e634270784cb399b9a80b1c"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.33.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-iossimulatorarm64-0.33.0-metadata.jar",
+          "url": "core-permission-di-koin-iossimulatorarm64-0.33.0-metadata.jar",
+          "size": 2694,
+          "sha512": "f965c78e1a5a25a2ad8bbfb0c3c976ada0cdd3a64c1a303c6912b50d418371b923428a1a48acf9073a9229b8bf55707b241f2a12da17ca59a210d9837d0a65de",
+          "sha256": "c4edc204c3839df50685e777ce64beb5827b74d75eac53ccf47828f3484e00b4",
+          "sha1": "c870259d923a1127cac6e592d88304ad378ff34f",
+          "md5": "c3f9660a9e80cd3c5e695315fbb690dc"
+        }
+      ]
+    }
+  ]
+}

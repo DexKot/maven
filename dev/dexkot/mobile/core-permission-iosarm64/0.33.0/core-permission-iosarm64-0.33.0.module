@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission/0.33.0/core-permission-0.33.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission",
+    "version": "0.33.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-iosArm64Main-0.33.0.klib",
+          "url": "core-permission-iosarm64-0.33.0.klib",
+          "size": 76572,
+          "sha512": "0aff2c7b7ced7bd46659f682e53884c347d8f804ba1cb5c4ad8aef4e005961fa5a8c89ab33c012e47191717ec3bc50bac05b2a448e3536bfb3e9e31d758a7db4",
+          "sha256": "150d4b02ae1a8b80b636b3f5da91771b272db478ab5d7593791c0663185e652d",
+          "sha1": "60df5e2e4e69b0615becc9c986a80d286a747994",
+          "md5": "e9fa61554ead690e0be30e497c0ab48f"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-iosarm64-0.33.0-sources.jar",
+          "url": "core-permission-iosarm64-0.33.0-sources.jar",
+          "size": 21682,
+          "sha512": "7cddc89f3e3b86dbd7fb9a141b337297c2e9ba2e6b4ff521f268d603310593fca2b427e569ae68be6555a48eed4a4eacfa7dd9ab84e663a440b35ace03569de2",
+          "sha256": "1f9e1d5713dfe1030c1bef40976f2d616d4b57301bc922e46945ddf8e6b39f7c",
+          "sha1": "137d6692f8d2cb0eb63aacf18f5bf0aa8c028543",
+          "md5": "e442722e33e728e7193428c1a02b0467"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-iosarm64-0.33.0-metadata.jar",
+          "url": "core-permission-iosarm64-0.33.0-metadata.jar",
+          "size": 12830,
+          "sha512": "6c5e859deded47e54fd6ea88b7814a800aac741952633a2a85fbf91bb6c1516521a086847f97e3e108e7c87eed65abfed26850067702077383a937c578ea44cf",
+          "sha256": "a666b28c776dd3c9298bab8aa04ac923ecc6ec3964c40c7016c59c2adff2aacf",
+          "sha1": "0be3dbe35161c93cf61f973712af66affe2d2bb5",
+          "md5": "eb4653395f85157768dffd3587d3edff"
+        }
+      ]
+    }
+  ]
+}
