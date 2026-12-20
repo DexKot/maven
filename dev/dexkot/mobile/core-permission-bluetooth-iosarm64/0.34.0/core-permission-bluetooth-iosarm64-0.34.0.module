@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-bluetooth/0.34.0/core-permission-bluetooth-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-bluetooth",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-bluetooth-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-bluetooth-iosarm64-0.34.0.klib",
+          "size": 12807,
+          "sha512": "054e7523af9de8c7c0a84b6b78306dca19b4964400c3ccf5f59be85b20172096db68a7daa264098245bdf7725799364c2cd43db561a73564cfe4dbf9c4e18eec",
+          "sha256": "c1a0a15f7856788d3d3138b2dad652bf34265c83b248cac28e234f1da0ea0261",
+          "sha1": "32cccc03072021065dace1a14725b70f2d14fe09",
+          "md5": "ce78dd0ed12bd407116323c50520ae69"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-bluetooth-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-bluetooth-iosarm64-0.34.0-sources.jar",
+          "size": 2200,
+          "sha512": "8b803f6a8cfbc47a8717c65ca32d9a9ad88e2f05ffbe35a5d5c567164c8ca31698f046a0083db6be72d1b831e764516c096dcf596fb318a2710203007eed693f",
+          "sha256": "bbe25efbfbc725ae248f86a39f9f826d150475cb373779c7670f0c1b29ca6d30",
+          "sha1": "40ddc6cd365a521ffb7b651a1775358cea913038",
+          "md5": "ac6db5eb83effe158a05a5dafa7c1c0c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-bluetooth-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-bluetooth-iosarm64-0.34.0-metadata.jar",
+          "size": 2956,
+          "sha512": "d47e745988ce1008e6afaa4919ecfbc8eb648ce99083d33acc41e62c7b9955014d99abd48e330c1d317525a68fae14daf319e7fac759e076afec3ec80da0ea5e",
+          "sha256": "f4f442a976cbad6502ea579a5087b59a18b141c14423aade74203c651abe39f4",
+          "sha1": "c0072be7d47e69a032f55e6549b20b4b2c329645",
+          "md5": "bc1552bc4e51ebe789bd9e6e888f43b1"
+        }
+      ]
+    }
+  ]
+}

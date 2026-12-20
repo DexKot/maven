@@ -1,0 +1,231 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-di-koin",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-metadata-0.34.0.jar",
+          "url": "core-permission-di-koin-0.34.0.jar",
+          "size": 2536,
+          "sha512": "cbeaa8009c6ee66f380a345cbf039c4830e0da64280f2dc5c86057397d5efc2c0f7d6074ab94670cfdb8b97fa2842490f28495330ddf0343dfc01ccde271beaf",
+          "sha256": "cfa4f13180a73e589714b6a4c5b58682f90087e1f1091e618d10152b27189e6a",
+          "sha1": "7d0dc4435d47f50ba896b082f165b1fa8d63f86a",
+          "md5": "3c058b5d87c724eadf724f7b55bdc0d1"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "core-permission-di-koin-kotlin-0.34.0-sources.jar",
+          "url": "core-permission-di-koin-0.34.0-sources.jar",
+          "size": 3881,
+          "sha512": "3d17f7458a0f9eb63401bc01306e700a3ea446c96a0ba5809dd475fe1db7ecda9edbc3799a89913ae79e2d868982ba06a3978aa206cf3974639088ffbd608920",
+          "sha256": "5fac2379684685b8cb113b09b991868b2dabf8b5db8c38d81698e599f30eb08f",
+          "sha1": "c5fd5b0f1c7f12f4ee8bb08817107059272e03b6",
+          "md5": "afbd56fae648f7093badafb09f06a53a"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-android/0.34.0/core-permission-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-android/0.34.0/core-permission-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-android/0.34.0/core-permission-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iosarm64/0.34.0/core-permission-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iosarm64/0.34.0/core-permission-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iosarm64/0.34.0/core-permission-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iossimulatorarm64/0.34.0/core-permission-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iossimulatorarm64/0.34.0/core-permission-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-di-koin-iossimulatorarm64/0.34.0/core-permission-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.dexkot.mobile",
+    "module": "core-ui-di-koin",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-ui",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ui-di-koin-metadata-0.34.0.jar",
+          "url": "core-ui-di-koin-0.34.0.jar",
+          "size": 2438,
+          "sha512": "af102fc102fbda84e7cf55c0147555c1b0bd784b53e1448b733fcd77676c493a2ceaf83d584e667b955bc58b620e099ba923bc628f8461612b237553839b64e2",
+          "sha256": "71b99b94c520b807063a9e5c5cb38d9825b78b93c5d9a8289e25487a7565df74",
+          "sha1": "426e5157475ecc87db1d2ab46315a984e6e6a1ac",
+          "md5": "b49d36f7ea5706f1b124f1f6797afd07"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "core-ui-di-koin-kotlin-0.34.0-sources.jar",
+          "url": "core-ui-di-koin-0.34.0-sources.jar",
+          "size": 3555,
+          "sha512": "5a6a5c465950d3c42d5f964bb6b7d875bca47779028137ee145cd0287c88ee6dc400a1a0dcb0c0b4e9d3f16950d3bebea72e1b2e53b84f347f0e169e4458c3ed",
+          "sha256": "c0d7f42e91d11795983022ccb763bac4b4bcfcc3708dd550da06fa2c98d76687",
+          "sha1": "5aed3026c917e4d3c91e5b6dac35d70cb5064a00",
+          "md5": "699cf56d39a65d57beaa02866ca7c99e"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-android/0.34.0/core-ui-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-android/0.34.0/core-ui-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-android/0.34.0/core-ui-di-koin-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iosarm64/0.34.0/core-ui-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iosarm64/0.34.0/core-ui-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iosarm64/0.34.0/core-ui-di-koin-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iossimulatorarm64/0.34.0/core-ui-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iossimulatorarm64/0.34.0/core-ui-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-ui-di-koin-iossimulatorarm64/0.34.0/core-ui-di-koin-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-ui-di-koin-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    }
+  ]
+}

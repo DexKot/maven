@@ -1,0 +1,177 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-di-koin/0.34.0/core-permission-di-koin-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-di-koin",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-release.aar",
+          "url": "core-permission-di-koin-android-0.34.0.aar",
+          "size": 5768,
+          "sha512": "d9eeb0bdeeca5261f51534c5a94a788a052142f0a7e8db9c06daca37dc67b8e88d709554b0db1c19c2fe0867393f98f918047ad5cfcae9701dee05a6ac5033a1",
+          "sha256": "924f0d071633b1ea551435e7700403c3717396ed49114109ea0f488a56b593a6",
+          "sha1": "2ed46c8fc7df4e35e25c9104cb39629c855c1e65",
+          "md5": "e6f8904c836031cb220920e1bc20fa24"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.insert-koin",
+          "module": "koin-android",
+          "version": {
+            "requires": "4.1.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "io.insert-koin",
+          "module": "koin-core",
+          "version": {
+            "requires": "4.1.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-di-koin-release.aar",
+          "url": "core-permission-di-koin-android-0.34.0.aar",
+          "size": 5768,
+          "sha512": "d9eeb0bdeeca5261f51534c5a94a788a052142f0a7e8db9c06daca37dc67b8e88d709554b0db1c19c2fe0867393f98f918047ad5cfcae9701dee05a6ac5033a1",
+          "sha256": "924f0d071633b1ea551435e7700403c3717396ed49114109ea0f488a56b593a6",
+          "sha1": "2ed46c8fc7df4e35e25c9104cb39629c855c1e65",
+          "md5": "e6f8904c836031cb220920e1bc20fa24"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "core-permission-di-koin-android-0.34.0-sources.jar",
+          "url": "core-permission-di-koin-android-0.34.0-sources.jar",
+          "size": 3923,
+          "sha512": "4127bb7e9f8c067c9ddd7a7ede1b30177d8648d78cf0c2e1aa52eaebe5acfccba4d2c564fb208a474e96b7baa16c4cb3c91ee3245ac12cc9f7bc56147fe1835e",
+          "sha256": "c6e769b162e96730c748c90af01b62147e73b84b63cb33a1b0045037e5d78d74",
+          "sha1": "60f26dd37b3e0d0b9a9f1e1cd8e34c1e0e383356",
+          "md5": "8d1ddbef04fca9af13c66e29eaefde7b"
+        }
+      ]
+    }
+  ]
+}

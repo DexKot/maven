@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-motion/0.34.0/core-permission-motion-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-motion",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-motion-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-motion-iosarm64-0.34.0.klib",
+          "size": 7111,
+          "sha512": "cd7644428e4588f1f66d3568935a89b68553f5d42661d14c278c149b38cac10a194da56fe3fa136997859d0a618e8c812051d59ff9d6b779c86d09d937886af1",
+          "sha256": "927010d30e9336f8320979f44b2904b70034d4bdb951d0cb9f311e9ac51a065f",
+          "sha1": "972e20013d1bb0a302afc320af3b481a16280c68",
+          "md5": "ee81268d08169af387570004b3721580"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-motion-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-motion-iosarm64-0.34.0-sources.jar",
+          "size": 2103,
+          "sha512": "12ffd31386f5ab7c85209e6a9bdbcd9b4924a612e42ea2699fcca3de298ee62d72c87ee4dc9721a5022c4baa7da5cd920f59392df2894a10d7e211d195336ca1",
+          "sha256": "c34fac538548eb845e47304eef69f641a0b114a2493d30b682c3bacc68f2599b",
+          "sha1": "ebc9eb958ea7aee2a2a8e39387006454f641f437",
+          "md5": "158abd255e50ee56a090979778d1ca74"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-motion-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-motion-iosarm64-0.34.0-metadata.jar",
+          "size": 2852,
+          "sha512": "34cb60fca105d5e11c815fedb5d046125d2e611376b03f4fda2e505ade45e6a34bfc750c62e709050c705d81f82f0ebb80e35d2d60084855ee1c01458e1f5889",
+          "sha256": "8df39ebd79f1b4fdb2852158482a1d1ccd6ac421302d9c894f55893dfc38f2f3",
+          "sha1": "6cc11c16a882a5b5a1067f5057f8ab255b08d9c5",
+          "md5": "443f2a192b4c121c133ee2941025818c"
+        }
+      ]
+    }
+  ]
+}

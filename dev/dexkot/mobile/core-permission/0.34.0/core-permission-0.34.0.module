@@ -1,0 +1,217 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-metadata-0.34.0.jar",
+          "url": "core-permission-0.34.0.jar",
+          "size": 9364,
+          "sha512": "7db83df761ab0aa8fbddd3ab72f27691c506aab28c73cad2826446c1126ccacf4cfef02bc6c6eed4af46a42b90e778d50490392e6a94530a8df1203627c62d9b",
+          "sha256": "e749367899c18330c0ed5fdd0915c3910e19e1a253d976c4c932347eede2d9d8",
+          "sha1": "4c2e254c58d87bd10e0fee8294cd410a67f3f1f6",
+          "md5": "27ac89765c8e2cbe82f31e5125c65eb6"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "core-permission-kotlin-0.34.0-sources.jar",
+          "url": "core-permission-0.34.0-sources.jar",
+          "size": 19378,
+          "sha512": "61b94fd9bed8b9ecf45ca709588e95f453e7f1592b594a7e0cc17748ff2884b59419b2528fbb3c2e29364a617d63a756a02ef830f1d284b95c87edfbfd880b23",
+          "sha256": "fe7e8837412a0610bb82d6d0cf75c254a2b38e256b6d761d2b96407980cbc6ff",
+          "sha1": "0002dd8913c94063e8d7d209d90d09af191dea6d",
+          "md5": "396a97a83c51c24f01b2ebad93016213"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-android/0.34.0/core-permission-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-android/0.34.0/core-permission-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../core-permission-android/0.34.0/core-permission-android-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-android",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iosarm64/0.34.0/core-permission-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iosarm64/0.34.0/core-permission-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iosarm64/0.34.0/core-permission-iosarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iosarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iossimulatorarm64/0.34.0/core-permission-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iossimulatorarm64/0.34.0/core-permission-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../core-permission-iossimulatorarm64/0.34.0/core-permission-iossimulatorarm64-0.34.0.module",
+        "group": "dev.dexkot.mobile",
+        "module": "core-permission-iossimulatorarm64",
+        "version": "0.34.0"
+      }
+    }
+  ]
+}

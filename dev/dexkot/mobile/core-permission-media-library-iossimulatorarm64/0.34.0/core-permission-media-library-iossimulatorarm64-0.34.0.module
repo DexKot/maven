@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-media-library/0.34.0/core-permission-media-library-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-media-library",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-media-library-iosSimulatorArm64Main-0.34.0.klib",
+          "url": "core-permission-media-library-iossimulatorarm64-0.34.0.klib",
+          "size": 5769,
+          "sha512": "28a84a72cbcd46b21b925fff609cd484c34716f884e2cfa160cb3450d38e125a4c39fd850c8623d5ba0bbe0190e58db2e1a82978f8a16c2d78d088a90a18aa3c",
+          "sha256": "bc3c4cc6b9cfa29359ceaac52d9d07d3298efd218da7232b27350bfa2b950617",
+          "sha1": "945f642dea6afa9219160bfc7bdc2f5a3fac127a",
+          "md5": "f233de191bc091a06853e7db249ca7b7"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-media-library-iossimulatorarm64-0.34.0-sources.jar",
+          "url": "core-permission-media-library-iossimulatorarm64-0.34.0-sources.jar",
+          "size": 1866,
+          "sha512": "78cd1e6635c0ebc4150689f73a679c0df535dbcdded9e5d658eea5ee25bda8e62d86a3ed127fb12bfc46ea74bb65eb455bdc555ee1ccdd8396646fd4363b4cc7",
+          "sha256": "663de2b05f2b2cf7d92c72b6b48fd563788516d548118fa1314e7064a567e8f5",
+          "sha1": "4e8267937781cd2bb66837665885bdc974724861",
+          "md5": "451c7303b86797e1079bdf236a1e80f6"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-media-library-iossimulatorarm64-0.34.0-metadata.jar",
+          "url": "core-permission-media-library-iossimulatorarm64-0.34.0-metadata.jar",
+          "size": 2764,
+          "sha512": "30ad0926ef51a0d94f67a36893e28a44789e70f3a5066ee5e1c9c950fd0ebc32c816fe9ecd0ce72097d36a17d6358c63cbd165ad32a4fbeb4649163a9afb479d",
+          "sha256": "a57395a02d7e0cf11882d252602715ed9233fe8550840117c9883dc1888f93de",
+          "sha1": "3bf076727f9aca74daef44ff5ae8d6c55107818d",
+          "md5": "07a0aa4d06f07d46cc40fce60a376def"
+        }
+      ]
+    }
+  ]
+}

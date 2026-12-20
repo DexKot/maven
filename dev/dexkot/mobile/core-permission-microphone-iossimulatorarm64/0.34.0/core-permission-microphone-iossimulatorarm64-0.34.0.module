@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-microphone/0.34.0/core-permission-microphone-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-microphone",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-microphone-iosSimulatorArm64Main-0.34.0.klib",
+          "url": "core-permission-microphone-iossimulatorarm64-0.34.0.klib",
+          "size": 5988,
+          "sha512": "479498f8788be9a2604b481169ca232f5d70d66ad024424035190d206b1eea1ad89c7e6fc24efa0923b84d049f80e4ab8530e0ec24e9b806e6e3b5ea6272fbf7",
+          "sha256": "87edba4e71089c6df85c9aff4aef9dfd7fd6480adfe46a670f375ac4022d8e36",
+          "sha1": "42a11bd5db656e1e31882a08ccb3d3254cbbdd6c",
+          "md5": "a2502a1146df77afb9a3c2b776744377"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-microphone-iossimulatorarm64-0.34.0-sources.jar",
+          "url": "core-permission-microphone-iossimulatorarm64-0.34.0-sources.jar",
+          "size": 1933,
+          "sha512": "79209695a16dff67b3949d248033415fcf76d9e5f7e857d927c7640c916d85e2c428b5f9185001c87c03bbc377609a6c7c8d5da22d670be08d92250e64571df3",
+          "sha256": "5f51c46a4da6e25b271281d666879b720ad342b666a1504abfeb57dc658ac658",
+          "sha1": "7602a75725dfb2a440c1e4ce564992189aabfd02",
+          "md5": "b216ac011d622b882bfaecc9114ad28e"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-microphone-iossimulatorarm64-0.34.0-metadata.jar",
+          "url": "core-permission-microphone-iossimulatorarm64-0.34.0-metadata.jar",
+          "size": 2803,
+          "sha512": "8025e740e9669c243c154aa5f19b081b8022667270a0c92ae82fbb8230f901d1183f43693f48883fb951c4404723736113ef76883a498bd3f21a54b8ccd33b5e",
+          "sha256": "7e6dca5ced7bdbbf92dfd16ce4f04786244d1b3823a40823998e94a3e1750996",
+          "sha1": "18f63a84f85f67080110e6d7cf8079114260866e",
+          "md5": "d76f982b59f1b9b193daf3507ce9b189"
+        }
+      ]
+    }
+  ]
+}

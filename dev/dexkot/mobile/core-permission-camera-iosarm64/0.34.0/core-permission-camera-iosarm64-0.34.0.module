@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-camera/0.34.0/core-permission-camera-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-camera",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-camera-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-camera-iosarm64-0.34.0.klib",
+          "size": 5783,
+          "sha512": "b5a8ba53ddcfc4c851be39ce34a0d328e6a4d9882fa797260b944e5f3ee7e015ecaee7be927ef09911b0f77a604990ae4102b4a181881fe6f33f59a66e9f1f32",
+          "sha256": "8804fadcec71ca8a5d980f055fb8cd716b0ccb860a0c0a41124bc8db5bf9e9a5",
+          "sha1": "aa60a547d5d1a9f8ffb39d2bfcc7c95318c3c8e8",
+          "md5": "2993d6fd90e65dfdb4304ab54f398393"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-camera-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-camera-iosarm64-0.34.0-sources.jar",
+          "size": 1850,
+          "sha512": "1194df377235f4eeae23990d147400243158945432b5afb390834e7e695af90c11b9888ac087ab790dc7054f62a2175dd3b6d1683cf4ec50398e9f1ae6e9af7a",
+          "sha256": "f0b0f394d251ee83455e92a4f9cbb5139f986ed30ecd89619dd1f40711ce3091",
+          "sha1": "6f52b28e161bfa7ed9453b00ad8f37d61408d7af",
+          "md5": "60f152865b92b16fd174f38db648d129"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-camera-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-camera-iosarm64-0.34.0-metadata.jar",
+          "size": 2699,
+          "sha512": "f42fde4c1d067d7da302ebc4707d9c533171bbe0e6077b213326ffcbadef3f9ff138fea0a9eec05b860b852442e0746795b62f7bbf64b5c4bae82288b3e23aa2",
+          "sha256": "9c5d521b1f169977224de0d9bf9798a6b4c2496ea2da398eb17bcf6981838019",
+          "sha1": "0ce313c5e9820445570fa9de88c70e7b9a32130e",
+          "md5": "162fa4405e5fd5ecb31b1aa2e48e0c00"
+        }
+      ]
+    }
+  ]
+}

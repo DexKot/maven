@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-photos/0.34.0/core-permission-photos-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-photos",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-photos-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-photos-iosarm64-0.34.0.klib",
+          "size": 5889,
+          "sha512": "956b9754c4420169efa701c09e7bd2de35284959b89b437255bf2ab08d07549de6923f81b42acd3c7338b93b6f5a4d87715012e817d1249d347a1148f89ecbd1",
+          "sha256": "c8cbcd0021cf513bde9b8923026c546a62e732bed3d99dc3b04dc32f81c712ef",
+          "sha1": "316d07df67082f1e46043a2de2554870d6cec104",
+          "md5": "bb10041af7990db09cdff172ed9e56d0"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-photos-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-photos-iosarm64-0.34.0-sources.jar",
+          "size": 1939,
+          "sha512": "6af93230e75cfec93bc873d8677fe51006869c6bfc666166623622cdc25a2382c04dfa7cdb5678500f465e79c017431212e321721be878c2eca3c5d1a6b1690a",
+          "sha256": "577ee9260139137b4f3dbec19b42982b2136219d2163cda36a1b165900d6ec27",
+          "sha1": "25490bb25f09df9f109fc609e84bdeeef5f15e3c",
+          "md5": "e7214dac58114747f9a2991fc945635f"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-photos-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-photos-iosarm64-0.34.0-metadata.jar",
+          "size": 2793,
+          "sha512": "185415cdbac0c65c463419111224ad994e5688d342b9a192cb719d36cde8ee971941d7c599ce91b3cb13da8872c52ae9040d466411267da5eee9c8f0d1163a75",
+          "sha256": "6cd3e1f72eb76f9d15b941f9417c8ca16c72abfce77098c322cfb6dbc413ead5",
+          "sha1": "e2d1f85adad5aed3077bda46757dc9983147c80b",
+          "md5": "a08fb2212487848762b942e2befe054b"
+        }
+      ]
+    }
+  ]
+}

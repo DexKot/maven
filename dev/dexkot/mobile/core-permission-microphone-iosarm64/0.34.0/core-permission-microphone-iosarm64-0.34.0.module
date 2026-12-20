@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-microphone/0.34.0/core-permission-microphone-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-microphone",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-microphone-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-microphone-iosarm64-0.34.0.klib",
+          "size": 5922,
+          "sha512": "96c24d9166cc356f178424a19a4412593daed893b46983520497d060aed97e4a3530989d16adab0b2f05194063dc7f40c75930bfc8f63e01243a99a8806c6c1d",
+          "sha256": "6d2e4c162a16070d85214e82768be5a72bbce7371731217e4d7bd5232fba49ab",
+          "sha1": "910984bff547b89dd0a4fc903ee543d36529869c",
+          "md5": "a4ba5e944964114908ac88786fce7002"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-microphone-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-microphone-iosarm64-0.34.0-sources.jar",
+          "size": 1933,
+          "sha512": "79209695a16dff67b3949d248033415fcf76d9e5f7e857d927c7640c916d85e2c428b5f9185001c87c03bbc377609a6c7c8d5da22d670be08d92250e64571df3",
+          "sha256": "5f51c46a4da6e25b271281d666879b720ad342b666a1504abfeb57dc658ac658",
+          "sha1": "7602a75725dfb2a440c1e4ce564992189aabfd02",
+          "md5": "b216ac011d622b882bfaecc9114ad28e"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-microphone-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-microphone-iosarm64-0.34.0-metadata.jar",
+          "size": 2803,
+          "sha512": "8025e740e9669c243c154aa5f19b081b8022667270a0c92ae82fbb8230f901d1183f43693f48883fb951c4404723736113ef76883a498bd3f21a54b8ccd33b5e",
+          "sha256": "7e6dca5ced7bdbbf92dfd16ce4f04786244d1b3823a40823998e94a3e1750996",
+          "sha1": "18f63a84f85f67080110e6d7cf8079114260866e",
+          "md5": "d76f982b59f1b9b193daf3507ce9b189"
+        }
+      ]
+    }
+  ]
+}

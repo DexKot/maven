@@ -1,0 +1,156 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission/0.34.0/core-permission-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-release.aar",
+          "url": "core-permission-android-0.34.0.aar",
+          "size": 32328,
+          "sha512": "c83497c1d460dacf0d21af08edc2bba0faaf40289a7c0d8f1c23ff2063db7b76b4ae25e940b0c2ad3acd5212220f1ffa815e3bd812a57d9d0f00f9cda6b428e8",
+          "sha256": "a5ec1df3e22981c6bd395bbe57419954733a7fa7c90cef46eeea6bb60741f1bc",
+          "sha1": "4c3bc495622b7620403b40cb308f2ae8bc49e4e2",
+          "md5": "5fe76936b204543a170c11a3190d4231"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-ktx",
+          "version": {
+            "requires": "1.12.4"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-release.aar",
+          "url": "core-permission-android-0.34.0.aar",
+          "size": 32328,
+          "sha512": "c83497c1d460dacf0d21af08edc2bba0faaf40289a7c0d8f1c23ff2063db7b76b4ae25e940b0c2ad3acd5212220f1ffa815e3bd812a57d9d0f00f9cda6b428e8",
+          "sha256": "a5ec1df3e22981c6bd395bbe57419954733a7fa7c90cef46eeea6bb60741f1bc",
+          "sha1": "4c3bc495622b7620403b40cb308f2ae8bc49e4e2",
+          "md5": "5fe76936b204543a170c11a3190d4231"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "core-permission-android-0.34.0-sources.jar",
+          "url": "core-permission-android-0.34.0-sources.jar",
+          "size": 14923,
+          "sha512": "e2b55f8dcfe4357852edd2c9bc79939268db7cf3efa5916e4f33d5124be107fef867aadd7376028cfc8570c9c6b70c6aed59687b8eb8f97ba987d7bc0677d67a",
+          "sha256": "7867651a9cc8d994c38d6ed98687738fbfd1091914f3998e6695c3d6aaf3917c",
+          "sha1": "cfc97a57b29d8955f86a41cbea1e880a3fd6226b",
+          "md5": "fa447ef85820e03710654f846ab496e9"
+        }
+      ]
+    }
+  ]
+}

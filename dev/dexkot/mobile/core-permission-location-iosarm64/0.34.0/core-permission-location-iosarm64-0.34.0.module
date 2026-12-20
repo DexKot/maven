@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core-permission-location/0.34.0/core-permission-location-0.34.0.module",
+    "group": "dev.dexkot.mobile",
+    "module": "core-permission-location",
+    "version": "0.34.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-location-iosArm64Main-0.34.0.klib",
+          "url": "core-permission-location-iosarm64-0.34.0.klib",
+          "size": 15778,
+          "sha512": "8db6c2a9ab234c3e8d830fd70c8b245179925c086bff6e29c10418a5f1d200f4eea4f15da2590d8275d3c3f79fc958af6436984530be665912ffd98433dc6b2b",
+          "sha256": "e665aa06d8d5fc6e10553be8550f41a5654866f43d4aa3b0ce4e58fd9596353b",
+          "sha1": "19b4d18144be43190c999560c872494e6fe618b5",
+          "md5": "0181d18da36952c4bbf29817318de643"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-permission-location-iosarm64-0.34.0-sources.jar",
+          "url": "core-permission-location-iosarm64-0.34.0-sources.jar",
+          "size": 2769,
+          "sha512": "a784b61a231f057f1b6eac0b8d731a5520620f2b3fe53c289a6f705fdcd956e486fec8892ec064c5caf79a5fc672fbd4151f1d6c722187b0e4d0339bf22ae6c5",
+          "sha256": "6e6db08d80f1ecb0c44b1482dc1e3a207f0efc110b26430aea6c540ece4c690a",
+          "sha1": "6e9aa7bd748c6f306a7402f112a795163ef5326c",
+          "md5": "a427cc41194ceb0b44b6e6626af3e512"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.dexkot.mobile",
+          "module": "core-permission",
+          "version": {
+            "requires": "0.34.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-permission-location-iosarm64-0.34.0-metadata.jar",
+          "url": "core-permission-location-iosarm64-0.34.0-metadata.jar",
+          "size": 3538,
+          "sha512": "e9fb96e6ccf29c5dbcfc7d0ef528194bd6c4bdd14f27f6fcdebecf459b7c7d7f3f9e5423e552dd1044af684fa8cb802fcc9735c882f4d5ea2912af1ac0076b26",
+          "sha256": "b8d6ac578ecb7aafc9f03bd0788c7abe17d47d04144c016ecf1dab6855eaf373",
+          "sha1": "9640c103959bf3918a15e0893f80cec2165d1792",
+          "md5": "9ff7735ed3e06fbae52c6ed8ecec623d"
+        }
+      ]
+    }
+  ]
+}
